@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# Output directory (results are regenerated on each run)
+output/
+
+# OS
+.DS_Store
+Thumbs.db
